@@ -3,39 +3,39 @@
         "RESULT": {
             "OIL": [
                 {
-                    "TRADE_DT": "20261228",
+                    "TRADE_DT": "20261229",
                     "PRODCD": "B034",
                     "PRODNM": "고급휘발유",
-                    "PRICE": "2225.41",
-                    "DIFF": "-1.12"
+                    "PRICE": "2223.04",
+                    "DIFF": "-2.24"
                 },
                 {
-                    "TRADE_DT": "20261228",
+                    "TRADE_DT": "20261229",
                     "PRODCD": "B027",
                     "PRODNM": "휘발유",
-                    "PRICE": "1805.46",
-                    "DIFF": "-0.73"
+                    "PRICE": "1804.24",
+                    "DIFF": "-1.09"
                 },
                 {
-                    "TRADE_DT": "20261228",
+                    "TRADE_DT": "20261229",
                     "PRODCD": "D047",
                     "PRODNM": "자동차용경유",
-                    "PRICE": "1797.91",
-                    "DIFF": "-0.46"
+                    "PRICE": "1796.85",
+                    "DIFF": "-1.08"
                 },
                 {
-                    "TRADE_DT": "20261228",
+                    "TRADE_DT": "20261229",
                     "PRODCD": "C004",
                     "PRODNM": "실내등유",
-                    "PRICE": "1536.48",
-                    "DIFF": "-0.55"
+                    "PRICE": "1536.03",
+                    "DIFF": "-0.52"
                 },
                 {
-                    "TRADE_DT": "20261228",
+                    "TRADE_DT": "20261229",
                     "PRODCD": "K015",
                     "PRODNM": "자동차용부탄",
-                    "PRICE": "1177.90",
-                    "DIFF": "-0.07"
+                    "PRICE": "1177.83",
+                    "DIFF": "-0.11"
                 }
             ]
         }
@@ -47,169 +47,169 @@
                     "SIDOCD": "00",
                     "SIDONM": "전국",
                     "PRODCD": "B027",
-                    "PRICE": 1805.46,
-                    "DIFF": 1805.46
+                    "PRICE": 1804.24,
+                    "DIFF": 1804.24
                 },
                 {
                     "SIDOCD": "00",
                     "SIDONM": "전국",
                     "PRODCD": "B034",
-                    "PRICE": 2225.41,
-                    "DIFF": 2225.41
+                    "PRICE": 2223.04,
+                    "DIFF": 2223.04
                 },
                 {
                     "SIDOCD": "00",
                     "SIDONM": "전국",
                     "PRODCD": "C004",
-                    "PRICE": 1536.48,
-                    "DIFF": 1536.48
+                    "PRICE": 1536.03,
+                    "DIFF": 1536.03
                 },
                 {
                     "SIDOCD": "00",
                     "SIDONM": "전국",
                     "PRODCD": "D047",
-                    "PRICE": 1797.91,
-                    "DIFF": 1797.91
+                    "PRICE": 1796.85,
+                    "DIFF": 1796.85
                 },
                 {
                     "SIDOCD": "00",
                     "SIDONM": "전국",
                     "PRODCD": "K015",
-                    "PRICE": 1177.9,
-                    "DIFF": 1177.9
+                    "PRICE": 1177.83,
+                    "DIFF": 1177.83
                 },
                 {
                     "SIDOCD": "01",
                     "SIDONM": "서울",
                     "PRODCD": "B027",
-                    "PRICE": 1844.92,
-                    "DIFF": -1.18
+                    "PRICE": 1843.28,
+                    "DIFF": -1.49
                 },
                 {
                     "SIDOCD": "01",
                     "SIDONM": "서울",
                     "PRODCD": "B034",
-                    "PRICE": 2289.26,
-                    "DIFF": -1.45
+                    "PRICE": 2287.25,
+                    "DIFF": -1.53
                 },
                 {
                     "SIDOCD": "01",
                     "SIDONM": "서울",
                     "PRODCD": "C004",
-                    "PRICE": 1686.88,
-                    "DIFF": -1.6
+                    "PRICE": 1686.32,
+                    "DIFF": -0.56
                 },
                 {
                     "SIDOCD": "01",
                     "SIDONM": "서울",
                     "PRODCD": "D047",
-                    "PRICE": 1834.32,
-                    "DIFF": -0.66
+                    "PRICE": 1832.91,
+                    "DIFF": -1.36
                 },
                 {
                     "SIDOCD": "01",
                     "SIDONM": "서울",
                     "PRODCD": "K015",
-                    "PRICE": 1237.79,
-                    "DIFF": 0.0
+                    "PRICE": 1237.06,
+                    "DIFF": -0.73
                 },
                 {
                     "SIDOCD": "02",
                     "SIDONM": "경기",
                     "PRODCD": "B027",
-                    "PRICE": 1799.05,
-                    "DIFF": -0.71
+                    "PRICE": 1797.75,
+                    "DIFF": -1.29
                 },
                 {
                     "SIDOCD": "02",
                     "SIDONM": "경기",
                     "PRODCD": "B034",
-                    "PRICE": 2224.53,
-                    "DIFF": -0.19
+                    "PRICE": 2221.03,
+                    "DIFF": -3.49
                 },
                 {
                     "SIDOCD": "02",
                     "SIDONM": "경기",
                     "PRODCD": "C004",
-                    "PRICE": 1559.44,
-                    "DIFF": -0.32
-                },
-                {
-                    "SIDOCD": "02",
-                    "SIDONM": "경기",
-                    "PRODCD": "D047",
-                    "PRICE": 1790.73,
-                    "DIFF": -0.35
-                },
-                {
-                    "SIDOCD": "02",
-                    "SIDONM": "경기",
-                    "PRODCD": "K015",
-                    "PRICE": 1179.9,
+                    "PRICE": 1559.34,
                     "DIFF": -0.22
                 },
                 {
+                    "SIDOCD": "02",
+                    "SIDONM": "경기",
+                    "PRODCD": "D047",
+                    "PRICE": 1789.74,
+                    "DIFF": -1.16
+                },
+                {
+                    "SIDOCD": "02",
+                    "SIDONM": "경기",
+                    "PRODCD": "K015",
+                    "PRICE": 1179.69,
+                    "DIFF": -0.37
+                },
+                {
                     "SIDOCD": "03",
                     "SIDONM": "강원",
                     "PRODCD": "B027",
-                    "PRICE": 1819.55,
-                    "DIFF": -0.64
+                    "PRICE": 1818.58,
+                    "DIFF": -1.01
                 },
                 {
                     "SIDOCD": "03",
                     "SIDONM": "강원",
                     "PRODCD": "B034",
-                    "PRICE": 2225.64,
-                    "DIFF": -1.85
+                    "PRICE": 2224.84,
+                    "DIFF": -0.66
                 },
                 {
                     "SIDOCD": "03",
                     "SIDONM": "강원",
                     "PRODCD": "C004",
-                    "PRICE": 1510.97,
-                    "DIFF": 0.12
+                    "PRICE": 1509.64,
+                    "DIFF": -0.99
                 },
                 {
                     "SIDOCD": "03",
                     "SIDONM": "강원",
                     "PRODCD": "D047",
-                    "PRICE": 1814.15,
-                    "DIFF": -0.03
+                    "PRICE": 1812.85,
+                    "DIFF": -0.85
                 },
                 {
                     "SIDOCD": "03",
                     "SIDONM": "강원",
                     "PRODCD": "K015",
                     "PRICE": 1208.44,
-                    "DIFF": -0.25
+                    "DIFF": 0.0
                 },
                 {
                     "SIDOCD": "04",
                     "SIDONM": "충북",
                     "PRODCD": "B027",
-                    "PRICE": 1813.07,
-                    "DIFF": -0.74
+                    "PRICE": 1812.08,
+                    "DIFF": -0.72
                 },
                 {
                     "SIDOCD": "04",
                     "SIDONM": "충북",
                     "PRODCD": "B034",
-                    "PRICE": 2222.8,
-                    "DIFF": -1.63
+                    "PRICE": 2222.21,
+                    "DIFF": -0.59
                 },
                 {
                     "SIDOCD": "04",
                     "SIDONM": "충북",
                     "PRODCD": "C004",
-                    "PRICE": 1521.03,
-                    "DIFF": -0.66
+                    "PRICE": 1520.23,
+                    "DIFF": -1.43
                 },
                 {
                     "SIDOCD": "04",
                     "SIDONM": "충북",
                     "PRODCD": "D047",
-                    "PRICE": 1805.16,
-                    "DIFF": -1.07
+                    "PRICE": 1804.19,
+                    "DIFF": -0.8
                 },
                 {
                     "SIDOCD": "04",
@@ -222,29 +222,29 @@
                     "SIDOCD": "05",
                     "SIDONM": "충남",
                     "PRODCD": "B027",
-                    "PRICE": 1812.14,
-                    "DIFF": -0.98
+                    "PRICE": 1811.15,
+                    "DIFF": -1.03
                 },
                 {
                     "SIDOCD": "05",
                     "SIDONM": "충남",
                     "PRODCD": "B034",
-                    "PRICE": 2218.83,
-                    "DIFF": -1.27
+                    "PRICE": 2217.89,
+                    "DIFF": -0.94
                 },
                 {
                     "SIDOCD": "05",
                     "SIDONM": "충남",
                     "PRODCD": "C004",
-                    "PRICE": 1507.64,
-                    "DIFF": -0.93
+                    "PRICE": 1507.55,
+                    "DIFF": -0.57
                 },
                 {
                     "SIDOCD": "05",
                     "SIDONM": "충남",
                     "PRODCD": "D047",
-                    "PRICE": 1802.46,
-                    "DIFF": -0.84
+                    "PRICE": 1802.27,
+                    "DIFF": -0.19
                 },
                 {
                     "SIDOCD": "05",
@@ -257,29 +257,29 @@
                     "SIDOCD": "06",
                     "SIDONM": "전북",
                     "PRODCD": "B027",
-                    "PRICE": 1804.52,
-                    "DIFF": -0.02
+                    "PRICE": 1802.94,
+                    "DIFF": -1.08
                 },
                 {
                     "SIDOCD": "06",
                     "SIDONM": "전북",
                     "PRODCD": "B034",
-                    "PRICE": 2243.07,
-                    "DIFF": -0.05
+                    "PRICE": 2242.55,
+                    "DIFF": -0.52
                 },
                 {
                     "SIDOCD": "06",
                     "SIDONM": "전북",
                     "PRODCD": "C004",
-                    "PRICE": 1513.35,
-                    "DIFF": -0.4
+                    "PRICE": 1511.48,
+                    "DIFF": -0.69
                 },
                 {
                     "SIDOCD": "06",
                     "SIDONM": "전북",
                     "PRODCD": "D047",
-                    "PRICE": 1798.93,
-                    "DIFF": -0.27
+                    "PRICE": 1797.98,
+                    "DIFF": -0.69
                 },
                 {
                     "SIDOCD": "06",
@@ -292,64 +292,64 @@
                     "SIDOCD": "08",
                     "SIDONM": "경북",
                     "PRODCD": "B027",
-                    "PRICE": 1802.08,
-                    "DIFF": -0.59
+                    "PRICE": 1800.7,
+                    "DIFF": -1.28
                 },
                 {
                     "SIDOCD": "08",
                     "SIDONM": "경북",
                     "PRODCD": "B034",
-                    "PRICE": 2233.35,
-                    "DIFF": -1.48
+                    "PRICE": 2227.89,
+                    "DIFF": -4.67
                 },
                 {
                     "SIDOCD": "08",
                     "SIDONM": "경북",
                     "PRODCD": "C004",
-                    "PRICE": 1522.87,
-                    "DIFF": -0.79
+                    "PRICE": 1522.25,
+                    "DIFF": -0.82
                 },
                 {
                     "SIDOCD": "08",
                     "SIDONM": "경북",
                     "PRODCD": "D047",
-                    "PRICE": 1794.02,
-                    "DIFF": -0.64
+                    "PRICE": 1792.55,
+                    "DIFF": -2.13
                 },
                 {
                     "SIDOCD": "08",
                     "SIDONM": "경북",
                     "PRODCD": "K015",
                     "PRICE": 1163.86,
-                    "DIFF": 0.01
+                    "DIFF": 0.0
                 },
                 {
                     "SIDOCD": "09",
                     "SIDONM": "경남",
                     "PRODCD": "B027",
-                    "PRICE": 1801.54,
-                    "DIFF": -0.97
+                    "PRICE": 1800.0,
+                    "DIFF": -1.13
                 },
                 {
                     "SIDOCD": "09",
                     "SIDONM": "경남",
                     "PRODCD": "B034",
-                    "PRICE": 2193.13,
-                    "DIFF": -1.14
+                    "PRICE": 2192.38,
+                    "DIFF": -0.72
                 },
                 {
                     "SIDOCD": "09",
                     "SIDONM": "경남",
                     "PRODCD": "C004",
-                    "PRICE": 1553.5,
-                    "DIFF": -0.88
+                    "PRICE": 1552.64,
+                    "DIFF": -0.07
                 },
                 {
                     "SIDOCD": "09",
                     "SIDONM": "경남",
                     "PRODCD": "D047",
-                    "PRICE": 1794.65,
-                    "DIFF": -0.26
+                    "PRICE": 1792.92,
+                    "DIFF": -1.68
                 },
                 {
                     "SIDOCD": "09",
@@ -362,29 +362,29 @@
                     "SIDOCD": "10",
                     "SIDONM": "부산",
                     "PRODCD": "B027",
-                    "PRICE": 1789.68,
-                    "DIFF": -0.91
+                    "PRICE": 1788.03,
+                    "DIFF": -1.47
                 },
                 {
                     "SIDOCD": "10",
                     "SIDONM": "부산",
                     "PRODCD": "B034",
-                    "PRICE": 2203.19,
-                    "DIFF": -2.53
+                    "PRICE": 2200.51,
+                    "DIFF": -1.3
                 },
                 {
                     "SIDOCD": "10",
                     "SIDONM": "부산",
                     "PRODCD": "C004",
-                    "PRICE": 1600.0,
-                    "DIFF": -1.56
+                    "PRICE": 1600.45,
+                    "DIFF": -0.93
                 },
                 {
                     "SIDOCD": "10",
                     "SIDONM": "부산",
                     "PRODCD": "D047",
-                    "PRICE": 1781.94,
-                    "DIFF": 0.38
+                    "PRICE": 1780.42,
+                    "DIFF": -0.56
                 },
                 {
                     "SIDOCD": "10",
@@ -397,8 +397,8 @@
                     "SIDOCD": "11",
                     "SIDONM": "제주",
                     "PRODCD": "B027",
-                    "PRICE": 1850.91,
-                    "DIFF": -0.44
+                    "PRICE": 1850.84,
+                    "DIFF": -0.65
                 },
                 {
                     "SIDOCD": "11",
@@ -411,15 +411,15 @@
                     "SIDOCD": "11",
                     "SIDONM": "제주",
                     "PRODCD": "C004",
-                    "PRICE": 1506.73,
-                    "DIFF": -0.66
+                    "PRICE": 1505.9,
+                    "DIFF": -0.59
                 },
                 {
                     "SIDOCD": "11",
                     "SIDONM": "제주",
                     "PRODCD": "D047",
-                    "PRICE": 1834.81,
-                    "DIFF": -0.3
+                    "PRICE": 1834.57,
+                    "DIFF": -0.54
                 },
                 {
                     "SIDOCD": "11",
@@ -432,29 +432,29 @@
                     "SIDOCD": "14",
                     "SIDONM": "대구",
                     "PRODCD": "B027",
-                    "PRICE": 1780.7,
-                    "DIFF": -0.55
+                    "PRICE": 1779.76,
+                    "DIFF": -1.23
                 },
                 {
                     "SIDOCD": "14",
                     "SIDONM": "대구",
                     "PRODCD": "B034",
-                    "PRICE": 2221.87,
-                    "DIFF": -0.18
+                    "PRICE": 2219.15,
+                    "DIFF": -2.63
                 },
                 {
                     "SIDOCD": "14",
                     "SIDONM": "대구",
                     "PRODCD": "C004",
-                    "PRICE": 1563.19,
-                    "DIFF": -0.35
+                    "PRICE": 1563.54,
+                    "DIFF": -1.41
                 },
                 {
                     "SIDOCD": "14",
                     "SIDONM": "대구",
                     "PRODCD": "D047",
-                    "PRICE": 1771.78,
-                    "DIFF": -0.56
+                    "PRICE": 1771.21,
+                    "DIFF": -0.72
                 },
                 {
                     "SIDOCD": "14",
@@ -467,29 +467,29 @@
                     "SIDOCD": "15",
                     "SIDONM": "인천",
                     "PRODCD": "B027",
-                    "PRICE": 1790.04,
-                    "DIFF": -1.09
+                    "PRICE": 1788.9,
+                    "DIFF": -0.51
                 },
                 {
                     "SIDOCD": "15",
                     "SIDONM": "인천",
                     "PRODCD": "B034",
-                    "PRICE": 2205.91,
-                    "DIFF": -1.88
+                    "PRICE": 2200.93,
+                    "DIFF": -3.44
                 },
                 {
                     "SIDOCD": "15",
                     "SIDONM": "인천",
                     "PRODCD": "C004",
-                    "PRICE": 1566.34,
-                    "DIFF": 1.04
+                    "PRICE": 1567.83,
+                    "DIFF": 1.26
                 },
                 {
                     "SIDOCD": "15",
                     "SIDONM": "인천",
                     "PRODCD": "D047",
-                    "PRICE": 1787.55,
-                    "DIFF": -0.66
+                    "PRICE": 1786.05,
+                    "DIFF": -0.94
                 },
                 {
                     "SIDOCD": "15",
@@ -502,29 +502,29 @@
                     "SIDOCD": "17",
                     "SIDONM": "대전",
                     "PRODCD": "B027",
-                    "PRICE": 1793.97,
-                    "DIFF": -0.79
+                    "PRICE": 1793.41,
+                    "DIFF": -0.39
                 },
                 {
                     "SIDOCD": "17",
                     "SIDONM": "대전",
                     "PRODCD": "B034",
-                    "PRICE": 2243.95,
-                    "DIFF": -0.72
+                    "PRICE": 2242.63,
+                    "DIFF": -1.32
                 },
                 {
                     "SIDOCD": "17",
                     "SIDONM": "대전",
                     "PRODCD": "C004",
-                    "PRICE": 1563.31,
-                    "DIFF": -1.72
+                    "PRICE": 1564.0,
+                    "DIFF": -0.17
                 },
                 {
                     "SIDOCD": "17",
                     "SIDONM": "대전",
                     "PRODCD": "D047",
-                    "PRICE": 1787.97,
-                    "DIFF": -0.82
+                    "PRICE": 1787.3,
+                    "DIFF": -1.03
                 },
                 {
                     "SIDOCD": "17",
@@ -537,64 +537,64 @@
                     "SIDOCD": "18",
                     "SIDONM": "울산",
                     "PRODCD": "B027",
-                    "PRICE": 1785.17,
-                    "DIFF": -0.65
+                    "PRICE": 1784.45,
+                    "DIFF": -0.24
                 },
                 {
                     "SIDOCD": "18",
                     "SIDONM": "울산",
                     "PRODCD": "B034",
-                    "PRICE": 2221.4,
-                    "DIFF": -5.01
+                    "PRICE": 2216.8,
+                    "DIFF": -3.13
                 },
                 {
                     "SIDOCD": "18",
                     "SIDONM": "울산",
                     "PRODCD": "C004",
-                    "PRICE": 1582.85,
-                    "DIFF": 1.31
+                    "PRICE": 1584.12,
+                    "DIFF": 1.27
                 },
                 {
                     "SIDOCD": "18",
                     "SIDONM": "울산",
                     "PRODCD": "D047",
-                    "PRICE": 1781.41,
-                    "DIFF": -0.07
+                    "PRICE": 1780.17,
+                    "DIFF": -2.16
                 },
                 {
                     "SIDOCD": "18",
                     "SIDONM": "울산",
                     "PRODCD": "K015",
                     "PRICE": 1184.74,
-                    "DIFF": 0.0
+                    "DIFF": -0.07
                 },
                 {
                     "SIDOCD": "19",
                     "SIDONM": "세종",
                     "PRODCD": "B027",
-                    "PRICE": 1800.86,
-                    "DIFF": -0.35
+                    "PRICE": 1799.39,
+                    "DIFF": -1.33
                 },
                 {
                     "SIDOCD": "19",
                     "SIDONM": "세종",
                     "PRODCD": "B034",
-                    "PRICE": 2267.57,
-                    "DIFF": 0.0
+                    "PRICE": 2266.86,
+                    "DIFF": -0.35
                 },
                 {
                     "SIDOCD": "19",
                     "SIDONM": "세종",
                     "PRODCD": "C004",
-                    "PRICE": 1511.97,
-                    "DIFF": 0.0
+                    "PRICE": 1510.45,
+                    "DIFF": -1.52
                 },
                 {
                     "SIDOCD": "19",
                     "SIDONM": "세종",
                     "PRODCD": "D047",
-                    "PRICE": 1794.55,
-                    "DIFF": -0.31
+                    "PRICE": 1793.14,
+                    "DIFF": -2.52
                 },
                 {
                     "SIDOCD": "19",
@@ -607,29 +607,29 @@
                     "SIDOCD": "20",
                     "SIDONM": "전남광주",
                     "PRODCD": "B027",
-                    "PRICE": 1808.63,
-                    "DIFF": -0.73
+                    "PRICE": 1807.44,
+                    "DIFF": -1.05
                 },
                 {
                     "SIDOCD": "20",
                     "SIDONM": "전남광주",
                     "PRODCD": "B034",
-                    "PRICE": 2142.86,
-                    "DIFF": -1.79
+                    "PRICE": 2143.47,
+                    "DIFF": -1.39
                 },
                 {
                     "SIDOCD": "20",
                     "SIDONM": "전남광주",
                     "PRODCD": "C004",
-                    "PRICE": 1525.1,
-                    "DIFF": -0.98
+                    "PRICE": 1525.25,
+                    "DIFF": -0.4
                 },
                 {
                     "SIDOCD": "20",
                     "SIDONM": "전남광주",
                     "PRODCD": "D047",
-                    "PRICE": 1802.62,
-                    "DIFF": -0.37
+                    "PRICE": 1801.72,
+                    "DIFF": -0.64
                 },
                 {
                     "SIDOCD": "20",
